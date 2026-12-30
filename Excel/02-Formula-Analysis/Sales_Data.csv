@@ -1,0 +1,21 @@
+Order ID,Salesperson,City,Product,Quantity,Unit Price,Sales Amount
+ORD1001,Rahul,Delhi,Laptop,3,45000,135000
+ORD1002,Priya,Jaipur,Monitor,5,12000,60000
+ORD1003,Amit,Dehradun,Keyboard,12,1800,21600
+ORD1004,Neha,Lucknow,Laptop,2,45000,90000
+ORD1005,Rohit,Delhi,Printer,4,15000,60000
+ORD1006,Pooja,Agra,Mouse,25,700,17500
+ORD1007,Karan,Noida,Monitor,7,12000,84000
+ORD1008,Simran,Delhi,Laptop,4,45000,180000
+ORD1009,Manish,Meerut,Printer,3,15000,45000
+ORD1010,Anjali,Dehradun,Keyboard,15,1800,27000
+ORD1011,Aman,Delhi,Laptop,10,45000,450000
+ORD1012,Rahul,Mumbai,Mouse,14,700,9800
+ORD1013,Vivek,Jaipur,Keyboard,6,1800,10800
+ORD1014,Ankit,Delhi,3,4,12000,48000
+ORD1015,Rohit,Lucknow,Printer,8,15000,120000
+ORD1016,Aman,Mumbai,Laptop,12,45000,540000
+ORD1017,Vivek,Delhi,Mouse,11,700,7700
+ORD1018,Rahul,Jaipur,Keyboard,9,1800,16200
+ORD1019,Rohit,Delhi,Monitor,10,12000,120000
+ORD1020,Ankit,Mumbai,Printer,12,15000,180000
